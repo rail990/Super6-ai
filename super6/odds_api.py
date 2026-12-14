@@ -26,8 +26,17 @@ def get(path, **params):
         print(f"credits remaining: {r.headers.get('x-requests-remaining')}", file=sys.stderr)
         return json.load(r)
 
+ALIASES = {"mancity": "manchestercity", "manutd": "manchesterunited", "manunited": "manchesterunited",
+           "spurs": "tottenhamhotspur", "tottenham": "tottenhamhotspur", "nottmforest": "nottinghamforest",
+           "forest": "nottinghamforest", "wolves": "wolverhamptonwanderers", "brighton": "brightonandhovealbion",
+           "westham": "westhamunited", "newcastle": "newcastleunited", "leeds": "leedsunited",
+           "sheffutd": "sheffieldunited", "sheffwed": "sheffieldwednesday", "qpr": "queensparkrangers",
+           "westbrom": "westbromwichalbion", "psg": "parissaintgermain", "inter": "intermilan"}
+
 def norm(s):
-    return "".join(c for c in s.lower() if c.isalnum()).replace("fc", "").replace("afc", "")
+    k = "".join(c for c in s.lower() if c.isalnum())
+    k = ALIASES.get(k, k)
+    return k[:-2] if k.endswith("fc") and len(k) > 4 else k
 
 def match(name, wanted):
     a, b = [norm(x) for x in wanted.replace(" vs ", " v ").split(" v ")]
