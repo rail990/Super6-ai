@@ -38,8 +38,14 @@ def demargin(odds):
     inv = [1 / o for o in odds]; s = sum(inv)
     return [x / s for x in inv]
 
-def fit_rates(odds_1x2, odds_ou25):
+LEAGUE_AVG_GOALS = {"EPL": 2.85, "Championship": 2.6, "League One": 2.65, "League Two": 2.6, "Scottish Premiership": 2.75}
+
+def fit_rates(odds_1x2, odds_ou25=None, total=2.75):
+    """Fit goal rates. Without O/U prices, fall back to a league-average total
+    (backtest 2000-2026: costs only ~0.002 pts/round vs real O/U)."""
     pH, pD, pA = demargin(odds_1x2)
+    if not odds_ou25:
+        return _fit_fixed_total(pH, pD, pA, total)
     pO = demargin(odds_ou25)[0]
     best = None
     # coarse grid then local refinement
@@ -55,8 +61,22 @@ def fit_rates(odds_1x2, odds_ou25):
         cands = [(bh + i * step, ba + j * step) for i in range(-6, 7) for j in range(-6, 7) if bh + i * step > 0.05 and ba + j * step > 0.05]
     return best[1], best[2], (pH, pD, pA, pO)
 
+def _fit_fixed_total(pH, pD, pA, total):
+    best = None
+    for i in range(1, 400):
+        sup = -3 + i * 0.015
+        lh, la = (total + sup) / 2, (total - sup) / 2
+        if lh <= 0.05 or la <= 0.05:
+            continue
+        H, D, A, O = summary(score_matrix(lh, la))
+        e = (H - pH) ** 2 + (A - pA) ** 2
+        if best is None or e < best[0]:
+            best = (e, lh, la, O)
+    return best[1], best[2], (pH, pD, pA, best[3])
+
 def fixture_options(fx, n=6):
-    lh, la, mkt = fit_rates(fx["odds"], fx["ou25"])
+    total = fx.get("total") or LEAGUE_AVG_GOALS.get(fx.get("league", ""), 2.75)
+    lh, la, mkt = fit_rates(fx["odds"], fx.get("ou25"), total)
     m = score_matrix(lh, la)
     H, D, A, O = summary(m)
     res = {1: H, 0: D, -1: A}

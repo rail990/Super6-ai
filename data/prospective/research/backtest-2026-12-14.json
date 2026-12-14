@@ -1,23 +1,42 @@
 {
   "date": "2026-12-14",
   "author": "Claude",
-  "data": {"source": "github.com/xgabora/Club-Football-Match-Data-2000-2025 (Matches.csv, bet365 1X2 + O/U 2.5 odds, final scores)", "leagues": ["EPL (E0)", "Championship (E1)"], "train": "2005-08 to 2021-06, 14,909 matches", "test": "2021-07 to 2026-09, 4,726 matches"},
+  "data": {
+    "source": "github.com/xgabora/Club-Football-Match-Data-2000-2025 (Matches.csv, bet365 1X2 + O/U 2.5 odds, final scores)",
+    "leagues": [
+      "EPL (E0)",
+      "Championship (E1)"
+    ],
+    "train": "2005-08 to 2021-06, 14,909 matches",
+    "test": "2021-07 to 2026-09, 4,726 matches"
+  },
   "metric": "Super 6 points per match (5 exact / 2 result) picking the max-expected-points score",
   "results_test": {
     "A_guessed_total_2.8_rho_-0.06": 1.318,
     "B_real_OU_rho_-0.06": 1.342,
     "C_real_OU_rho_-0.025 (adopted)": 1.343,
-    "D_learned_score_cell_corrections": 1.340,
+    "D_learned_score_cell_corrections": 1.34,
     "E_corrections_by_favourite_strength": 1.336,
     "F_kNN_empirical_blend_best": 1.343,
     "best_price_across_books_instead_of_bet365": "-0.008 vs C",
-    "always_favourite_2-1": 1.310,
-    "always_favourite_1-0": 1.330,
+    "always_favourite_2-1": 1.31,
+    "always_favourite_1-0": 1.33,
     "always_1-1": 0.869
   },
   "paired_gain_C_vs_A": "+0.025 +/- 0.016 per match (~ +0.15 per round)",
   "rho_fit": "max-likelihood on train: -0.025",
-  "round_simulation_1500_random_6_match_rounds": {"EP_picks": {"mean": 8.08, "p13": 0.146, "p10": 0.316}, "13plus_optimised": {"mean": 8.09, "p13": 0.148, "p10": 0.318}},
+  "round_simulation_1500_random_6_match_rounds": {
+    "EP_picks": {
+      "mean": 8.08,
+      "p13": 0.146,
+      "p10": 0.316
+    },
+    "13plus_optimised": {
+      "mean": 8.09,
+      "p13": 0.148,
+      "p10": 0.318
+    }
+  },
   "conclusions": [
     "Use real over/under 2.5 prices for every fixture; never estimate the total.",
     "rho = -0.025 (fitted), replacing the hand-set -0.06.",
@@ -25,5 +44,36 @@
     "EP-max and 13+-max picks are equivalent in practice.",
     "Odds-based ceiling is ~8.1 points per round and ~15% chance of 13+; the remaining edge is fresh odds near the deadline and late team news."
   ],
-  "code": ["super6/odds_model.py", "research/backtest/"]
+  "code": [
+    "super6/odds_model.py",
+    "research/backtest/"
+  ],
+  "extended_backtest_2000_2026": {
+    "matches": 55895,
+    "leagues": [
+      "E0",
+      "E1",
+      "E2",
+      "E3",
+      "SC0"
+    ],
+    "points_per_round": {
+      "old_guessed_2.8_rho_-0.06": 7.71,
+      "1X2_plus_league_avg_total": 7.87,
+      "NEW_1X2_plus_OU": 7.87,
+      "fav_2-1": 7.57,
+      "fav_1-0": 7.84,
+      "home_2-1": 6.88
+    },
+    "new_vs_old": "+0.165 +/- 0.029 per round, better in every era and every league",
+    "OU_vs_league_avg_total": "+0.002 +/- 0.015 per round (no real difference)",
+    "by_league_new": {
+      "EPL": 8.57,
+      "Championship": 7.6,
+      "League One": 7.74,
+      "League Two": 7.56,
+      "Scottish Prem": 8.44
+    },
+    "correction": "Earlier claim that O/U itself is worth ~0.15/round was wrong: the gain comes from a sensible league-specific total plus fitted rho; O/U adds almost nothing on top."
+  }
 }

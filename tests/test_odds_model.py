@@ -15,5 +15,10 @@ class OddsModelTest(unittest.TestCase):
         self.assertEqual(len(picks), 6)
         self.assertTrue(4 < ep < 12 and 0 < p13 < 1)
 
+class FallbackTest(unittest.TestCase):
+    def test_no_ou_fallback(self):
+        r = om.fixture_options({"home": "A", "away": "B", "odds": [1.8, 3.8, 4.5], "league": "EPL"})
+        self.assertAlmostEqual(sum(r["rates"]), 2.85, delta=0.05)
+
 if __name__ == "__main__":
     unittest.main()
