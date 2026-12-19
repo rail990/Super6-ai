@@ -1,0 +1,396 @@
+{
+  "fixture_id_map": {
+    "297": "408",
+    "298": "409",
+    "299": "410",
+    "300": "411",
+    "301": "412",
+    "302": "413"
+  },
+  "fixture_match_basis": "Exact home team, away team and scheduled kickoff. Sky challenge IDs changed between captures.",
+  "fixture_order": [
+    "297",
+    "298",
+    "299",
+    "300",
+    "301",
+    "302"
+  ],
+  "frozen_forecast_sha256": "22beea78aaccfb00c3e1b5b5f6d712bd92228ded6d8da683bb518bb6d54230a9",
+  "frozen_research": {
+    "away_goal_lift": {
+      "actual_minus_expected": -0.5109700000000004,
+      "additional_correct_outcomes": 1,
+      "exact_scores": 1,
+      "expected_points": 7.51097,
+      "fixture_points": [
+        0,
+        0,
+        0,
+        2,
+        5,
+        0
+      ],
+      "picks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "points": 7
+    },
+    "competition_shrinkage": {
+      "actual_minus_expected": -5.20763,
+      "additional_correct_outcomes": 1,
+      "exact_scores": 0,
+      "expected_points": 7.20763,
+      "fixture_points": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "picks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "points": 2
+    },
+    "dixon_coles": {
+      "actual_minus_expected": -5.7642,
+      "additional_correct_outcomes": 1,
+      "exact_scores": 0,
+      "expected_points": 7.7642,
+      "fixture_points": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "picks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "points": 2
+    },
+    "fixed_poisson": {
+      "actual_minus_expected": -7.55516,
+      "additional_correct_outcomes": 0,
+      "exact_scores": 0,
+      "expected_points": 7.55516,
+      "fixture_points": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "picks": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "points": 0
+    },
+    "opponent_adjusted_form": {
+      "actual_minus_expected": -0.6693199999999999,
+      "additional_correct_outcomes": 1,
+      "exact_scores": 1,
+      "expected_points": 7.66932,
+      "fixture_points": [
+        0,
+        0,
+        0,
+        2,
+        5,
+        0
+      ],
+      "picks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "points": 7
+    },
+    "reduced_home_advantage": {
+      "actual_minus_expected": -5.24325,
+      "additional_correct_outcomes": 1,
+      "exact_scores": 0,
+      "expected_points": 7.24325,
+      "fixture_points": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "picks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "points": 2
+    }
+  },
+  "scorecard": {
+    "deadline": "2026-11-29T12:00:00Z",
+    "fixtures": [
+      {
+        "away": "Liverpool",
+        "competition": "Premier League",
+        "home": "Everton",
+        "id": "408",
+        "kickoff": "2026-11-29T12:00:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/19",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "away": "Newcastle",
+        "competition": "Premier League",
+        "home": "Brighton",
+        "id": "409",
+        "kickoff": "2026-11-29T14:05:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/19",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "away": "Spurs",
+        "competition": "Premier League",
+        "home": "Sunderland",
+        "id": "410",
+        "kickoff": "2026-11-29T14:05:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/19",
+        "score": [
+          0,
+          2
+        ]
+      },
+      {
+        "away": "Hull",
+        "competition": "Premier League",
+        "home": "Crystal Palace",
+        "id": "411",
+        "kickoff": "2026-11-29T14:05:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/19",
+        "score": [
+          2,
+          3
+        ]
+      },
+      {
+        "away": "Bournemouth",
+        "competition": "Premier League",
+        "home": "Fulham",
+        "id": "412",
+        "kickoff": "2026-11-29T14:05:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/19",
+        "score": [
+          1,
+          2
+        ]
+      },
+      {
+        "away": "Man City",
+        "competition": "Premier League",
+        "home": "Arsenal",
+        "id": "413",
+        "kickoff": "2026-11-29T16:30:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/19",
+        "score": [
+          2,
+          2
+        ]
+      }
+    ],
+    "golden_goal": 5,
+    "id": "Sky 2026-27 Round 19",
+    "source": {
+      "available_at": "2026-11-29T20:16:22.757740+00:00",
+      "captured_at": "2026-11-29T20:16:22.757740+00:00",
+      "note": "Six score challenges and entry deadline from Sky Super 6.",
+      "source_sha256": "ebf8e0f410031077def8a8384fc12d89ccd7fb44f294eccdfe5dffc93bfe7da5",
+      "url": "https://api.s6.sbgservices.com/v2/round/19"
+    }
+  },
+  "submitted_entry": {
+    "actual_minus_expected": -0.524834381474693,
+    "additional_correct_outcomes": 1,
+    "exact_scores": 1,
+    "expected_points": 7.524834381474693,
+    "fixture_points": [
+      0,
+      0,
+      2,
+      0,
+      5,
+      0
+    ],
+    "picks": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "points": 7,
+    "source": "User-provided Sky Super 6 Round 19 result screenshots. Picks agree with the pre-deadline provisional chat forecast. No formal main-model freeze."
+  }
+}
