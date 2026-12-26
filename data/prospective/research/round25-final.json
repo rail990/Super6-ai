@@ -1,0 +1,173 @@
+{
+  "round_id": "Sky 2026-27 Round 25",
+  "deadline": "2026-12-26T15:00:00+00:00",
+  "frozen_at": "2026-12-26T10:48:49.463993+00:00",
+  "status": "final_submitted_picks",
+  "author": "Claude",
+  "recommended": {
+    "expected_points": 8.141,
+    "probability_13_plus": 0.1358
+  },
+  "golden_goal": {
+    "match_clock_minute": 4
+  },
+  "fixtures": [
+    {
+      "home": "Tottenham Hotspur",
+      "away": "Bournemouth",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "league": "EPL",
+      "odds": [
+        2.25,
+        3.5,
+        3.1
+      ],
+      "ou25": [
+        1.74,
+        2.08
+      ],
+      "books": 43,
+      "rates": [
+        1.554,
+        1.298
+      ],
+      "pick": [
+        2,
+        1
+      ],
+      "p_exact": 0.0905,
+      "p_result": 0.4306
+    },
+    {
+      "home": "Everton",
+      "away": "Sunderland",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "league": "EPL",
+      "odds": [
+        1.91,
+        3.4,
+        4.2
+      ],
+      "ou25": [
+        2.08,
+        1.73
+      ],
+      "books": 43,
+      "rates": [
+        1.528,
+        0.958
+      ],
+      "pick": [
+        1,
+        0
+      ],
+      "p_exact": 0.1241,
+      "p_result": 0.5024
+    },
+    {
+      "home": "Fulham",
+      "away": "Brighton and Hove Albion",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "league": "EPL",
+      "odds": [
+        4.33,
+        3.73,
+        1.8
+      ],
+      "ou25": [
+        1.78,
+        2.025
+      ],
+      "books": 43,
+      "rates": [
+        1.056,
+        1.746
+      ],
+      "pick": [
+        0,
+        1
+      ],
+      "p_exact": 0.1032,
+      "p_result": 0.5326
+    },
+    {
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "league": "EPL",
+      "odds": [
+        4.5,
+        4.1,
+        1.7
+      ],
+      "ou25": [
+        1.6,
+        2.33
+      ],
+      "books": 43,
+      "rates": [
+        1.126,
+        1.942
+      ],
+      "pick": [
+        1,
+        2
+      ],
+      "p_exact": 0.0988,
+      "p_result": 0.5609
+    },
+    {
+      "home": "Hull City",
+      "away": "Liverpool",
+      "kickoff": "2026-12-26T17:30:00Z",
+      "league": "EPL",
+      "odds": [
+        5.99,
+        4.87,
+        1.46
+      ],
+      "ou25": [
+        1.415,
+        2.91
+      ],
+      "books": 43,
+      "rates": [
+        1.104,
+        2.358
+      ],
+      "pick": [
+        1,
+        2
+      ],
+      "p_exact": 0.0963,
+      "p_result": 0.6503
+    },
+    {
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "kickoff": "2026-12-26T20:00:00Z",
+      "league": "EPL",
+      "odds": [
+        3.45,
+        3.8,
+        1.99
+      ],
+      "ou25": [
+        1.54,
+        2.48
+      ],
+      "books": 43,
+      "rates": [
+        1.352,
+        1.824
+      ],
+      "pick": [
+        1,
+        2
+      ],
+      "p_exact": 0.0939,
+      "p_result": 0.4835
+    }
+  ],
+  "note": "Change from 22 Dec provisional: Hull 0-2 -> 1-2 Liverpool (O/U 2.5 shortened to 1.415)."
+}
