@@ -1,0 +1,188 @@
+{
+  "actual_minus_expected": 6.059517306940222,
+  "expected_points": 7.940482693059778,
+  "fixtures": [
+    {
+      "away": "Leeds",
+      "forecast_fixture_id": "318",
+      "home": "Man City",
+      "pick": [
+        2,
+        1
+      ],
+      "points": 2,
+      "score": [
+        2,
+        0
+      ],
+      "sky_result_id": "318"
+    },
+    {
+      "away": "Sunderland",
+      "forecast_fixture_id": "319",
+      "home": "Liverpool",
+      "pick": [
+        2,
+        0
+      ],
+      "points": 2,
+      "score": [
+        2,
+        1
+      ],
+      "sky_result_id": "319"
+    },
+    {
+      "away": "Crystal Palace",
+      "forecast_fixture_id": "320",
+      "home": "Chelsea",
+      "pick": [
+        2,
+        1
+      ],
+      "points": 5,
+      "score": [
+        2,
+        1
+      ],
+      "sky_result_id": "320"
+    },
+    {
+      "away": "Man Utd",
+      "forecast_fixture_id": "321",
+      "home": "Newcastle",
+      "pick": [
+        2,
+        1
+      ],
+      "points": 5,
+      "score": [
+        2,
+        1
+      ],
+      "sky_result_id": "321"
+    },
+    {
+      "away": "Arsenal",
+      "forecast_fixture_id": "322",
+      "home": "Brentford",
+      "pick": [
+        0,
+        1
+      ],
+      "points": 0,
+      "score": [
+        1,
+        1
+      ],
+      "sky_result_id": "322"
+    },
+    {
+      "away": "Brighton",
+      "forecast_fixture_id": "323",
+      "home": "Bournemouth",
+      "pick": [
+        2,
+        1
+      ],
+      "points": 0,
+      "score": [
+        0,
+        0
+      ],
+      "sky_result_id": "323"
+    }
+  ],
+  "forecast_13_plus": 0.12342561842261322,
+  "forecast_sha256": "27c7592ed3eb358c19afacb2b19fb1507d8ea5e2b82178931dbc6b07f15d295e",
+  "golden_goal_actual": 9,
+  "golden_goal_prediction": 4,
+  "hit_13_plus": true,
+  "points": 14,
+  "scorecard": {
+    "deadline": "2026-12-02T19:30:00Z",
+    "fixtures": [
+      {
+        "away": "Leeds",
+        "competition": "Premier League",
+        "home": "Man City",
+        "id": "318",
+        "kickoff": "2026-12-02T19:30:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/20",
+        "score": [
+          2,
+          0
+        ]
+      },
+      {
+        "away": "Sunderland",
+        "competition": "Premier League",
+        "home": "Liverpool",
+        "id": "319",
+        "kickoff": "2026-12-02T19:30:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/20",
+        "score": [
+          2,
+          1
+        ]
+      },
+      {
+        "away": "Crystal Palace",
+        "competition": "Premier League",
+        "home": "Chelsea",
+        "id": "320",
+        "kickoff": "2026-12-02T19:30:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/20",
+        "score": [
+          2,
+          1
+        ]
+      },
+      {
+        "away": "Man Utd",
+        "competition": "Premier League",
+        "home": "Newcastle",
+        "id": "321",
+        "kickoff": "2026-12-02T20:15:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/20",
+        "score": [
+          2,
+          1
+        ]
+      },
+      {
+        "away": "Arsenal",
+        "competition": "Premier League",
+        "home": "Brentford",
+        "id": "322",
+        "kickoff": "2026-12-02T20:15:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/20",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "away": "Brighton",
+        "competition": "Premier League",
+        "home": "Bournemouth",
+        "id": "323",
+        "kickoff": "2026-12-02T20:15:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/20",
+        "score": [
+          0,
+          0
+        ]
+      }
+    ],
+    "golden_goal": 9,
+    "id": "Sky 2026-27 Round 20",
+    "source": {
+      "available_at": "2026-12-02T22:09:53.003018+00:00",
+      "captured_at": "2026-12-02T22:09:53.003018+00:00",
+      "note": "Six score challenges and entry deadline from Sky Super 6.",
+      "source_sha256": "c7b35dc8200d1c7203b2e285acc5dfc783f919407ef7d2c0c6a26262e99ba84a",
+      "url": "https://api.s6.sbgservices.com/v2/round/20"
+    }
+  }
+}

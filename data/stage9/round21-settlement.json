@@ -1,0 +1,195 @@
+{
+  "actual_minus_expected": -5.676519805003293,
+  "expected_points": 7.676519805003293,
+  "fixtures": [
+    {
+      "away": "Coventry",
+      "forecast_fixture_id": "325",
+      "home": "Man Utd",
+      "pick": [
+        2,
+        1
+      ],
+      "points": 2,
+      "score": [
+        3,
+        1
+      ],
+      "sky_result_id": "325"
+    },
+    {
+      "away": "Crystal Palace",
+      "forecast_fixture_id": "326",
+      "home": "Aston Villa",
+      "pick": [
+        2,
+        1
+      ],
+      "points": 0,
+      "score": [
+        3,
+        3
+      ],
+      "sky_result_id": "326"
+    },
+    {
+      "away": "Brighton",
+      "forecast_fixture_id": "327",
+      "home": "Nottm Forest",
+      "pick": [
+        0,
+        1
+      ],
+      "points": 0,
+      "score": [
+        0,
+        0
+      ],
+      "sky_result_id": "327"
+    },
+    {
+      "away": "Man City",
+      "forecast_fixture_id": "328",
+      "home": "Brentford",
+      "pick": [
+        0,
+        1
+      ],
+      "points": 0,
+      "score": [
+        1,
+        1
+      ],
+      "sky_result_id": "328"
+    },
+    {
+      "away": "Sunderland",
+      "forecast_fixture_id": "329",
+      "home": "Newcastle",
+      "pick": [
+        2,
+        1
+      ],
+      "points": 0,
+      "score": [
+        0,
+        1
+      ],
+      "sky_result_id": "329"
+    },
+    {
+      "away": "Arsenal",
+      "forecast_fixture_id": "330",
+      "home": "Spurs",
+      "pick": [
+        0,
+        1
+      ],
+      "points": 0,
+      "score": [
+        1,
+        1
+      ],
+      "sky_result_id": "330"
+    }
+  ],
+  "forecast_13_plus": 0.11327369755839542,
+  "forecast_sha256": "210c841578fcb8f7960ecb8985a57a4bf381aa7c2e9f2f331bc69ee5336466e7",
+  "golden_goal_actual": 8,
+  "golden_goal_prediction": 4,
+  "hit_13_plus": false,
+  "kickoff_changes": [
+    {
+      "final_sky_kickoff": "2026-12-05T16:35:00.000Z",
+      "fixture_id": "325",
+      "forecast_kickoff": "2026-12-05T15:00:00.000Z"
+    }
+  ],
+  "points": 2,
+  "scorecard": {
+    "deadline": "2026-12-05T15:00:00Z",
+    "fixtures": [
+      {
+        "away": "Coventry",
+        "competition": "Premier League",
+        "home": "Man Utd",
+        "id": "325",
+        "kickoff": "2026-12-05T16:35:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/21",
+        "score": [
+          3,
+          1
+        ]
+      },
+      {
+        "away": "Crystal Palace",
+        "competition": "Premier League",
+        "home": "Aston Villa",
+        "id": "326",
+        "kickoff": "2026-12-05T15:00:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/21",
+        "score": [
+          3,
+          3
+        ]
+      },
+      {
+        "away": "Brighton",
+        "competition": "Premier League",
+        "home": "Nottm Forest",
+        "id": "327",
+        "kickoff": "2026-12-05T17:30:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/21",
+        "score": [
+          0,
+          0
+        ]
+      },
+      {
+        "away": "Man City",
+        "competition": "Premier League",
+        "home": "Brentford",
+        "id": "328",
+        "kickoff": "2026-12-05T20:00:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/21",
+        "score": [
+          1,
+          1
+        ]
+      },
+      {
+        "away": "Sunderland",
+        "competition": "Premier League",
+        "home": "Newcastle",
+        "id": "329",
+        "kickoff": "2026-12-06T14:00:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/21",
+        "score": [
+          0,
+          1
+        ]
+      },
+      {
+        "away": "Arsenal",
+        "competition": "Premier League",
+        "home": "Spurs",
+        "id": "330",
+        "kickoff": "2026-12-06T16:30:00.000Z",
+        "kickoff_source": "https://api.s6.sbgservices.com/v2/round/21",
+        "score": [
+          1,
+          1
+        ]
+      }
+    ],
+    "golden_goal": 8,
+    "id": "Sky 2026-27 Round 21",
+    "source": {
+      "available_at": "2026-12-06T21:07:14.290720+00:00",
+      "captured_at": "2026-12-06T21:07:14.290720+00:00",
+      "note": "Six score challenges and entry deadline from Sky Super 6.",
+      "source_sha256": "8e36f7c41aa99d8d8ccf42ca32778ae8fe4b0e4cd5e1a43b714753c0219438f8",
+      "url": "https://api.s6.sbgservices.com/v2/round/21"
+    }
+  }
+}

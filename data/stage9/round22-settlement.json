@@ -1,0 +1,88 @@
+{
+  "round_id": "Sky 2026-27 Round 22",
+  "points": 5,
+  "pure_optimum_points": 10,
+  "golden_goal_actual": 2,
+  "golden_goal_prediction": 4,
+  "fixtures": [
+    {
+      "home": "Barcelona",
+      "away": "Man City",
+      "pick": [
+        2,
+        1
+      ],
+      "actual": [
+        2,
+        1
+      ],
+      "points": 5
+    },
+    {
+      "home": "Aston Villa",
+      "away": "PSG",
+      "pick": [
+        1,
+        2
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "home": "Man Utd",
+      "away": "RB Leipzig",
+      "pick": [
+        2,
+        1
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "pick": [
+        2,
+        1
+      ],
+      "actual": [
+        2,
+        4
+      ],
+      "points": 0
+    },
+    {
+      "home": "Liverpool",
+      "away": "Porto",
+      "pick": [
+        2,
+        1
+      ],
+      "actual": [
+        1,
+        2
+      ],
+      "points": 0
+    },
+    {
+      "home": "Dortmund",
+      "away": "Inter",
+      "pick": [
+        1,
+        1
+      ],
+      "actual": [
+        2,
+        1
+      ],
+      "points": 0
+    }
+  ],
+  "source": "https://api.s6.sbgservices.com/v2/round/22"
+}
