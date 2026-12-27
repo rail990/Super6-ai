@@ -43,9 +43,14 @@ def match(name, wanted):
     h, w = norm(name[0]), norm(name[1])
     return (a in h or h in a) and (b in w or w in b)
 
-def consensus(event):
+SHARP = {"pinnacle", "betfair_ex_uk", "betfair_ex_eu", "matchbook", "smarkets"}
+
+def consensus(event, only=None):
+    """Median prices across books (or only the named books)."""
     H, D, A, O, U = [], [], [], [], []
     for bk in event.get("bookmakers", []):
+        if only and bk["key"] not in only:
+            continue
         for m in bk["markets"]:
             if m["key"] == "h2h":
                 p = {o["name"]: o["price"] for o in m["outcomes"]}
@@ -69,6 +74,10 @@ def round_fixtures(wanted, sports=SPORTS):
             for w in wanted:
                 if w not in out and match((ev["home_team"], ev["away_team"]), w):
                     c = consensus(ev)
+                    sh = consensus(ev, SHARP)
+                    if sh["books"] and sh["ou25"]:
+                        c["sharp"] = {"odds": sh["odds"], "ou25": sh["ou25"], "books": sh["books"],
+                                      "names": sorted(b["key"] for b in ev["bookmakers"] if b["key"] in SHARP)}
                     out[w] = {"home": ev["home_team"], "away": ev["away_team"], "kickoff": ev["commence_time"],
                               "league": LEAGUE.get(sp, ""), **c}
         if len(out) == len(wanted):
