@@ -1,0 +1,86 @@
+{
+  "round_id": "Sky 2026-27 Round 26",
+  "points": 11,
+  "fixtures": [
+    {
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "pick": [
+        2,
+        0
+      ],
+      "actual": [
+        2,
+        0
+      ],
+      "points": 5
+    },
+    {
+      "home": "Fulham",
+      "away": "Arsenal",
+      "pick": [
+        0,
+        1
+      ],
+      "actual": [
+        1,
+        2
+      ],
+      "points": 2
+    },
+    {
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "pick": [
+        1,
+        0
+      ],
+      "actual": [
+        2,
+        2
+      ],
+      "points": 0
+    },
+    {
+      "home": "Coventry City",
+      "away": "Brentford",
+      "pick": [
+        1,
+        2
+      ],
+      "actual": [
+        1,
+        3
+      ],
+      "points": 2
+    },
+    {
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "pick": [
+        2,
+        1
+      ],
+      "actual": [
+        2,
+        5
+      ],
+      "points": 0
+    },
+    {
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "pick": [
+        0,
+        1
+      ],
+      "actual": [
+        0,
+        4
+      ],
+      "points": 2
+    }
+  ],
+  "steve_reported_points": 10,
+  "note": "Final picks scored 11; Steve reported 10 (provisional picks would also score 10)."
+}
