@@ -74,6 +74,80 @@
         "main": 11,
         "sharp": 11
       }
+    },
+    {
+      "round": 27,
+      "main": {
+        "picks": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "ep": 9.39,
+        "p13": 0.2083
+      },
+      "sharp": {
+        "picks": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "ep": 9.434,
+        "p13": 0.2115,
+        "fallback_to_main": [
+          "Arsenal",
+          "Liverpool",
+          "Bournemouth",
+          "Chelsea",
+          "Manchester City"
+        ]
+      },
+      "points": {
+        "main": null,
+        "sharp": null
+      }
     }
   ]
 }
