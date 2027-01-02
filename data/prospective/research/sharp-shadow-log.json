@@ -1,0 +1,153 @@
+{
+  "purpose": "Live comparison: median of all books (main, entered) vs sharp books only (Pinnacle, Betfair Exchange, Matchbook, Smarkets). Review at end of February 2027.",
+  "started": "2026-12-27",
+  "rounds": [
+    {
+      "round": 26,
+      "provisional": false,
+      "main": {
+        "picks": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "ep": 8.402,
+        "p13": 0.1502
+      },
+      "sharp": {
+        "picks": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "ep": 8.482,
+        "p13": 0.1548,
+        "fallback_to_main": [
+          "Newcastle United",
+          "Coventry City",
+          "Aston Villa"
+        ]
+      },
+      "points": {
+        "main": 11,
+        "sharp": 11
+      }
+    },
+    {
+      "round": 27,
+      "main": {
+        "picks": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "ep": 9.39,
+        "p13": 0.2083
+      },
+      "sharp": {
+        "picks": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "ep": 9.434,
+        "p13": 0.2115,
+        "fallback_to_main": [
+          "Arsenal",
+          "Liverpool",
+          "Bournemouth",
+          "Chelsea",
+          "Manchester City"
+        ]
+      },
+      "points": {
+        "main": null,
+        "sharp": null
+      }
+    }
+  ]
+}

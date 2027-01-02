@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-14",
+  "author": "Claude",
+  "sample": {"matches": 144, "rounds": 24, "sources": ["data/archive-rounds.json", "data/rounds.json", "data/stage9/*-settlement.json"]},
+  "outcome_rates": {"home": 0.431, "draw": 0.229, "away": 0.340},
+  "most_common_scores": {"2-1": 0.118, "1-1": 0.111, "1-0": 0.083, "0-1": 0.083, "0-0": 0.062, "1-2": 0.056, "2-0": 0.056},
+  "draws_per_round": {"0": 8, "1": 5, "2": 7, "3": 2, "4": 2},
+  "live_calibration_r22_r23": {"favourite_wins_expected": 6.1, "favourite_wins_actual": 6, "draws_expected": 2.9, "draws_actual": 4, "exact_hits_expected": 1.2, "exact_hits_actual": 1},
+  "conclusion": "Archive draw rate 22.9% matches the model's ~23-25% draw probabilities. Recent 8 draws in 18 is a cold run, not a model bias. Result calibration over R22-R23 is on target. No structural change; picking more draws would lower expected points. Improvement: use posted O/U prices for total goals instead of estimates."
+}

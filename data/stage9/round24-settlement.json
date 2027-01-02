@@ -1,0 +1,87 @@
+{
+  "round_id": "Sky 2026-27 Round 24",
+  "points": 15,
+  "golden_goal_actual": 7,
+  "golden_goal_prediction": 4,
+  "fixtures": [
+    {
+      "home": "Manchester City",
+      "away": "Hull City",
+      "pick": [
+        2,
+        0
+      ],
+      "actual": [
+        2,
+        1
+      ],
+      "points": 2
+    },
+    {
+      "home": "Leeds United",
+      "away": "Fulham",
+      "pick": [
+        1,
+        0
+      ],
+      "actual": [
+        3,
+        0
+      ],
+      "points": 2
+    },
+    {
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "pick": [
+        2,
+        1
+      ],
+      "actual": [
+        2,
+        1
+      ],
+      "points": 5
+    },
+    {
+      "home": "Brighton and Hove Albion",
+      "away": "Ipswich Town",
+      "pick": [
+        2,
+        0
+      ],
+      "actual": [
+        4,
+        0
+      ],
+      "points": 2
+    },
+    {
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "pick": [
+        1,
+        0
+      ],
+      "actual": [
+        2,
+        1
+      ],
+      "points": 2
+    },
+    {
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "pick": [
+        2,
+        0
+      ],
+      "actual": [
+        3,
+        2
+      ],
+      "points": 2
+    }
+  ],
+  "source": "https://api.s6.sbgservices.com/v2/round/24"
+}

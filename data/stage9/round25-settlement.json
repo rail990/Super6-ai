@@ -1,0 +1,85 @@
+{
+  "round_id": "Sky 2026-27 Round 25",
+  "points": 9,
+  "fixtures": [
+    {
+      "home": "Tottenham Hotspur",
+      "away": "Bournemouth",
+      "pick": [
+        2,
+        1
+      ],
+      "actual": [
+        1,
+        0
+      ],
+      "points": 2
+    },
+    {
+      "home": "Everton",
+      "away": "Sunderland",
+      "pick": [
+        1,
+        0
+      ],
+      "actual": [
+        0,
+        2
+      ],
+      "points": 0
+    },
+    {
+      "home": "Fulham",
+      "away": "Brighton and Hove Albion",
+      "pick": [
+        0,
+        1
+      ],
+      "actual": [
+        0,
+        4
+      ],
+      "points": 2
+    },
+    {
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "pick": [
+        1,
+        2
+      ],
+      "actual": [
+        0,
+        0
+      ],
+      "points": 0
+    },
+    {
+      "home": "Hull City",
+      "away": "Liverpool",
+      "pick": [
+        1,
+        2
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "points": 0
+    },
+    {
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "pick": [
+        1,
+        2
+      ],
+      "actual": [
+        1,
+        2
+      ],
+      "points": 5
+    }
+  ],
+  "source": "Sky round 25 + The Odds API scores"
+}

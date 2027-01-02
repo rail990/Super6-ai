@@ -1,0 +1,105 @@
+{
+  "round_id": "Sky 2026-27 Round 23",
+  "points": 8,
+  "golden_goal_actual": 1,
+  "golden_goal_prediction": 5,
+  "fixtures": [
+    {
+      "home": "Liverpool",
+      "away": "Leeds",
+      "pick": [
+        1,
+        0
+      ],
+      "actual": [
+        0,
+        0
+      ],
+      "points": 0
+    },
+    {
+      "home": "Ipswich",
+      "away": "Newcastle",
+      "pick": [
+        1,
+        2
+      ],
+      "actual": [
+        0,
+        3
+      ],
+      "points": 2
+    },
+    {
+      "home": "Man City",
+      "away": "Chelsea",
+      "pick": [
+        2,
+        1
+      ],
+      "actual": [
+        3,
+        3
+      ],
+      "points": 0
+    },
+    {
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "pick": [
+        1,
+        0
+      ],
+      "actual": [
+        4,
+        1
+      ],
+      "points": 2
+    },
+    {
+      "home": "Brighton",
+      "away": "Everton",
+      "pick": [
+        1,
+        0
+      ],
+      "actual": [
+        2,
+        1
+      ],
+      "points": 2
+    },
+    {
+      "home": "Coventry",
+      "away": "Aston Villa",
+      "pick": [
+        1,
+        2
+      ],
+      "actual": [
+        0,
+        6
+      ],
+      "points": 2
+    }
+  ],
+  "league_after": {
+    "Steve": [
+      8,
+      162
+    ],
+    "Michael Cook": [
+      1,
+      197
+    ],
+    "Stephen Edmunds": [
+      2,
+      189
+    ],
+    "Richard Marson": [
+      3,
+      186
+    ]
+  },
+  "source": "https://api.s6.sbgservices.com/v2/round/23"
+}
